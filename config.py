@@ -30,7 +30,7 @@ source_urls = [
 #                      "Alibaba Cloud", "Tencent" 等
 hotel_config = {
     "hotel_api": "",
-    "enabled": True,
+    "enabled": False,
     "allowed_orgs": ["China Mobile","Alibaba Cloud"],
 }
 
