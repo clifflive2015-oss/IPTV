@@ -75,7 +75,7 @@ epg_urls = [
 # enable_quality_check : True=启用质量检测（测活后过滤失效源），False=直接输出不过滤
 # check_timeout        : 单个 URL HTTP 请求超时时间（秒），超时视为失效
 # check_max_conn       : 最大并发检测数，调高可加速但更占带宽
-enable_quality_check = Fales
+enable_quality_check = False
 check_timeout    = 3.5
 check_max_conn   = 80
 
