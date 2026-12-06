@@ -19,7 +19,7 @@ max_lines_per_channel = 8
 # main.py 会依次请求这些地址，提取频道名和播放地址
 # 注：被注释掉的源暂时停用，可取消注释启用
 source_urls = [
-    "https://gh-proxy.com/https://gist.githubusercontent.com/shixuev5/ec55197e8f176c2710b814a3d886e786/raw/4bf10d077d49f1ab2ba4364bec34e54699856d3b/iptv6.m3u",
+    "https://m3u.ibert.me/o_cn.m3u",
 ]
 
 # ── 酒店源 ────────────────────────────────────────────
