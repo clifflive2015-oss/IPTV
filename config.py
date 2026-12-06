@@ -75,7 +75,7 @@ epg_urls = [
 # enable_quality_check : True=启用质量检测（测活后过滤失效源），False=直接输出不过滤
 # check_timeout        : 单个 URL HTTP 请求超时时间（秒），超时视为失效
 # check_max_conn       : 最大并发检测数，调高可加速但更占带宽
-enable_quality_check = True
+enable_quality_check = Fales
 check_timeout    = 3.5
 check_max_conn   = 80
 
@@ -93,7 +93,7 @@ check_max_conn   = 80
 #                      设为空字符串 "" = 不限制分辨率
 # ffprobe_max_streams: ffprobe 最多读取的流数量，避免大文件探流耗时过长
 ffmpeg_path        = ""        # 空 = 使用系统 PATH 里的 ffprobe
-enable_ffprobe     = True
+enable_ffprobe     = False
 ffprobe_timeout    = 3.5
 min_bitrate        = 0         # min_bitrate = 200000 → 码率>0 且 <200kbps 的源会被淘汰；码率=0 的源不受影响
 min_resolution     = "720"     # 宽度最低 720px
@@ -107,6 +107,6 @@ ffprobe_max_streams = 3
 # min_speed_kbps     : 最小速度阈值（kbps），低于此值的源会被过滤
 #                      0 = 不过滤（只评分不淘汰）
 #                      建议 2000（2 Mbps）避免推流卡顿
-enable_deep_probe  = True
+enable_deep_probe  = False
 deep_probe_timeout = 5.0
 min_speed_kbps     = 2500  # 2.5 Mbps
