@@ -301,7 +301,7 @@ async def async_main():
         channels = quality_checker.filter_dead_urls(channels, check_results)
         _print_domain_suggestions(fail_domains)
         logging.info("[质量检测] 完成")
-
+    check_results = {}
     updateChannelUrlsM3U(channels, template_channels, epg_id_map, check_results)
 
 
